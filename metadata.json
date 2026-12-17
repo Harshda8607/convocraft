@@ -1,0 +1,6 @@
+{
+  "name": "ConvoCraft — Intelligent Multi-Intent Chatbot",
+  "description": "A modular, session-aware multi-intent conversational assistant with guided flows, nested help menus, and contextual routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
